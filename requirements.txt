@@ -1,0 +1,7 @@
+sentence-transformers
+chromadb
+rank-bm25
+langchain-text-splitters
+google-genai
+streamlit
+pypdf
