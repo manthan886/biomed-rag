@@ -86,4 +86,5 @@ def answer(question, passages):
               "like [1]. If they do not contain the answer, say so.\n\n"
               f"Sources:\n{sources}\n\nQuestion: {question}")
     name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-    return genai.Client().models.generate_content(model=name, contents=prompt).text
+        client = genai.Client()
+    return client.models.generate_content(model=name, contents=prompt).text
